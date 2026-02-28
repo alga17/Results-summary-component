@@ -9,11 +9,10 @@
     --Orangey-yellow: hsl(39, 100%, 56%);
     --Green-teal: hsl(166, 100%, 37%);
     --Cobalt-blue: hsl(234, 85%, 45%);
-
 }
 
 html {
-    font-family: "Hanken Grotesk", sans-serif;
+    font-family: "Lexend Deca", sans-serif;
 }
 
 body {
@@ -28,44 +27,41 @@ body {
 
 .container {
     display: flex;
-    width: 500px;
-    height: 340px;
-    border-radius: 20px;
+    width: 730px;
+    height: 510px;
+    border-radius: 25px;
     background-color: rgb(255, 255, 255);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-
 }
+
 .score {
     display: flex;
     width: 50%;
     height: 100%;
-    background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%)); /* Сверху вниз */
+    background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%)); 
     border-radius: 20px;
     flex-direction: column;
     text-align: center;
-
-
-
 }
 
 h2 {
     color: rgb(206, 203, 203);
     text-align: center;
-    font-size: 15px;
+    font-size: 25px;
     padding: 20px;
-    margin: 0 0 5px 0;
+    margin: 20px 0 5px 0;
 
 }
 
 .circle {
     display: flex;
     flex-direction: column;
-    justify-content: center; /* центрирование по вертикали */
-    align-items: center; /* центрирование по горизонтали */
-    width: 120px;
-    height: 120px;
+    justify-content: center; 
+    align-items: center; 
+    width: 220px;
+    height: 220px;
     border-radius: 50%;
-    background: linear-gradient(to bottom, hsl(241, 81%, 54%), hsl(252, 100%, 67%));
+    background: hsl(253, 71%, 48%);
     margin: 0 auto 25px auto;
 
 }
@@ -73,7 +69,7 @@ h2 {
 .score-number {
     color: rgb(255, 255, 255);
     font-weight: 700;
-    font-size: 50px;
+    font-size: 100px;
     line-height: 1;
     margin-top: 20px;
 }
@@ -81,137 +77,127 @@ h2 {
 .score-total {
     color: rgb(155, 150, 150);
     font-weight: 700;
-    font-size: 12px;
+    font-size: 22px;
     opacity: 0.7;
 
 }
 
 .great {
-    font-size: 20px;
+    font-size: 30px;
     color: white;
     font-weight: 600;
 
 }
 
 .procent {
-    font-size: 15px;
+    font-size: 20px;
     color: rgb(212, 212, 212);
-    padding: 10px 20px;
+    padding: 15px 40px;
+    opacity: 0.8;
 
 }
 
 .summary {
     width: 50%;
     height: 100%;
-    padding: 20px 20px;
+    padding: 40px;
     display: flex;
     flex-direction: column;
 }
 
-.ss {
-    font-size: 15px;
+.summary_container {
+    font-size: 25px;
     font-weight: 600;
-
 }
 
 .item-img {
-    width: 18px;
-    height: 18px;
+    width: 30px;
+    height: 30px;
 }
 
-.a100 {
-    color: rgb(155, 155, 155);
-    font-size: 12px;
+.item-100 {
+    color: rgba(155, 155, 155, 0.8);
+    font-size: 16px;
 }
 
 .summary-items {
-    padding-top: 20px;
+    margin-top: 30px;
     display: flex;
     flex-direction: column;
     gap: 15px;
-    margin-bottom: 30px;
 }
 
 .name-reaction {
     color: var(--Light-red);
     font-weight: 600;
     text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
-
+    font-size: 20px;
 }
 
-.item-reaction {
+.item {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px;
+    padding: 15px;
     border-radius: 10px;
     font-weight: 700;
+    font-size: 20px;
+}
+
+.reaction {
     background-color: rgba(255, 87, 87, 0.1);
-
 }
 
-.item-memory {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px;
-    border-radius: 10px;
-    font-weight: 700;
+.memory {
     background-color: rgba(255, 176, 31, 0.1);
 }
+
+.verbal {
+    background-color: rgba(0, 189, 145, 0.1);
+}
+
+.visual {
+    background-color: rgba(17, 37, 212, 0.1);
+}
+
+
 
 .name-memory {
     color: var(--Orangey-yellow);
     font-weight: 600;
     text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
-
+    font-size: 20px;
 }
 
-.item-verbal {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px;
-    border-radius: 10px;
-    font-weight: 700;
-    background-color: rgba(0, 189, 145, 0.1);
-}
 
 .name-verbal {
     color: var(--Green-teal);
     font-weight: 600;
     text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
-
+    font-size: 20px;
 }
 
-.item-visual {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px;
-    border-radius: 10px;
-    font-weight: 700;
-    background-color: rgba(17, 37, 212, 0.1);
-}
 
 .name-visual {
     color: var(--Cobalt-blue);
     font-weight: 600;
     text-shadow: 1px 1px 1px rgba(17, 37, 212, 0.1);
-
+    font-size: 20px;
 }
 
 .button-text {
     color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: 500;
 }
 
 .button {
-    height: 35px;
-    width: 200px;
+    height: 55px;
+    width: 285px;
     background-color: hsl(224, 30%, 27%);
     border-radius: 50px;
-    border: 0;
-    margin-top: 10px;
+    border: none;
+    margin-top: 20px;
 
 }
 
